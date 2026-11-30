@@ -71,6 +71,12 @@ review, and checks pass. Releases the goal needs are included.
 - "Full send" and "full stop" are adapted from
   [tstack](https://github.com/t3dotgg/tstack) by `@t3dotgg`.
 
+## Contributing
+
+`/gn` and `/goodnight` are the same skill under two names. Edit
+`skills/gn/SKILL.md`, then copy it to `skills/goodnight/SKILL.md` and set
+`name: goodnight`. CI checks that they match.
+
 ## License
 
 [MIT](LICENSE)
